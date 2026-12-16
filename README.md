@@ -1,38 +1,34 @@
-# Hi, I'm Shriyank Reddy Singireddy
+# Shriyank Reddy Singireddy
 
-**Computer Science undergraduate at Arizona State University (Class of 2029)** · Software engineering, applied AI and AI security
+**Computer Science undergraduate, Arizona State University (Class of 2029)**  
+Software engineering · AI security · Test automation
 
-I build software that helps make AI systems more useful, reliable and secure. My projects combine Python-based security tooling, full-stack development, automated testing and reproducible evaluation.
+I build practical software and defensive AI tooling, with a focus on reproducible tests, clear architecture and honest evaluation.
 
-**Seeking an in-person Summer 2027 internship in Hyderabad, India (May–August).**
-
+**Summer 2027:** Available May 10–August 15 in Hyderabad, India; open to remote opportunities subject to location eligibility.  
 [LinkedIn](https://www.linkedin.com/in/singireddy-shriyank-reddy-656b0328b/) · [Email](mailto:ssingir9@asu.edu)
 
-## Selected projects
+## Selected engineering projects
 
-| Project | What I built | Engineering focus |
+| Project | Engineering work | Evidence to review |
 | :--- | :--- | :--- |
-| [**AgentBlackBox**](https://github.com/Shriyank-Reddy/AgentBlackBox) | A policy firewall and tamper-evident event recorder for simulated AI-agent tool calls. Includes an offline replay report and deterministic scenarios. | Python, policy enforcement, data-flow tracking, security testing |
-| [**ToolGuard**](https://github.com/Shriyank-Reddy/ToolGuard) | A static scanner for suspicious AI-agent tool definitions, with explainable findings, lockfile checks, SARIF output and CI integration. | Python, MCP security, developer tooling, CI |
-| [**Scoutly**](https://github.com/Shriyank-Reddy/Scoutly) | A browser-local internship discovery and tracking application with resume parsing, transparent matching and location filters. The documented demo uses labeled sample data until live refresh succeeds. | TypeScript, React, frontend engineering, data pipelines |
-| [**HiddenInk**](https://github.com/Shriyank-Reddy/HiddenInk) | A defensive PDF/DOCX inspection tool that surfaces hidden text and suspicious instructions intended for AI document screeners. | Python, document processing, classification, Streamlit |
-| [**PoisonWell**](https://github.com/Shriyank-Reddy/PoisonWell) | An experimental RAG security lab comparing a layered detection defense against synthetic attacks with separately reported development and held-out results. | Python, retrieval, evaluation, AI security |
+| [**AgentBlackBox**](https://github.com/Shriyank-Reddy/AgentBlackBox) | Python policy firewall, tamper-evident event recording, trace replay for simulated agents | [165 deterministic scenarios](https://github.com/Shriyank-Reddy/AgentBlackBox#benchmark-results) · 85% coverage gate · [demo](https://github.com/Shriyank-Reddy/AgentBlackBox#30-second-demo) |
+| [**Scoutly**](https://github.com/Shriyank-Reddy/Scoutly) | Browser-local resume parsing, explainable matching, job-board API ingestion and application tracking | [Screenshots](https://github.com/Shriyank-Reddy/Scoutly#screenshots) · [85 documented passing tests + Playwright smoke flow](https://github.com/Shriyank-Reddy/Scoutly/blob/main/STATUS.md) · sample-data demo |
+| [**ToolGuard**](https://github.com/Shriyank-Reddy/ToolGuard) | MCP tool-definition scanning, permission checks, change detection and SARIF reporting | 97 documented offline tests · [CI integration](https://github.com/Shriyank-Reddy/ToolGuard#use-it-as-a-github-action) · [held-out evaluation](https://github.com/Shriyank-Reddy/ToolGuard#results) |
+| [**PoisonWell**](https://github.com/Shriyank-Reddy/PoisonWell) | Layered RAG security experiments using a mock language model and synthetic data | [Evaluation methodology](https://github.com/Shriyank-Reddy/PoisonWell#results-real-numbers-from-python--m-poisonwellevaluate) · 100% to 50% attack success on 10 fresh held-out questions |
+| [**HiddenInk**](https://github.com/Shriyank-Reddy/HiddenInk) | Defensive PDF/DOCX scanner for hidden instructions and explainable risk findings | [Batch CLI](https://github.com/Shriyank-Reddy/HiddenInk#command-line) · 39 documented offline tests · [limitations](https://github.com/Shriyank-Reddy/HiddenInk#limitations) |
 
-## How I approach engineering
+> The AI-security experiments use simulated agents or synthetic data. Test counts and results are documented in the linked repositories, not claims of production adoption or real-world detection accuracy.
 
-- **Build for a specific problem:** prioritize working software and clear interfaces over feature count.
-- **Test and measure:** document test cases, experimental setup, failures and limitations.
-- **Be transparent:** distinguish synthetic demonstrations from production use, and development results from held-out evaluations.
-- **Learn by building:** use AI-assisted development while studying the implementation, reviewing changes and developing my own programming fundamentals.
+## Technical skills
 
-## Technical toolkit
+- **Languages:** Python, TypeScript, JavaScript, Java
+- **Application development:** React, HTTP APIs, SQLite, Streamlit
+- **Quality engineering:** pytest, Vitest, Playwright, Git, GitHub Actions, SARIF
+- **Applied AI and security:** scikit-learn, RAG evaluation, agent permissions, policy enforcement
 
-| Area | Tools and technologies |
-| :--- | :--- |
-| Programming | Python, TypeScript, JavaScript, Java |
-| Web and data | React, Streamlit, SQLite |
-| Applied AI | scikit-learn, NumPy, retrieval-augmented generation, model evaluation |
-| Quality and collaboration | Git, GitHub Actions, pytest, Vitest, Playwright |
-| Security interests | Prompt-injection detection, AI-agent policy enforcement, privacy engineering |
+## How I work
 
-Explore the repositories for installation instructions, demos, architecture, evaluation methodology and limitations. I welcome technical feedback and opportunities to learn from engineering teams.
+I use AI-assisted development as a learning tool, review implementations, and study the fundamentals behind each project. I document how to reproduce results, distinguish development from held-out evaluations, and report the limitations rather than hiding failures.
+
+I'm looking for a summer internship where I can contribute to software development, engineering quality or applied AI security while learning from experienced engineers.
