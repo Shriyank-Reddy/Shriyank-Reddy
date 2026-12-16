@@ -1,22 +1,38 @@
-## Shriyank Reddy
+# Hi, I'm Shriyank Reddy Singireddy
 
-Computer Science student at **Arizona State University**, working where AI meets cybersecurity: how LLM-based systems get attacked, and how to detect and measure those attacks.
+**Computer Science undergraduate at Arizona State University (Class of 2029)** · Software engineering, applied AI and AI security
 
-**Looking for Summer 2027 internships** in AI security, security engineering or ML engineering.
-Contact: ssingir9@asu.edu
+I build software that helps make AI systems more useful, reliable and secure. My projects combine Python-based security tooling, full-stack development, automated testing and reproducible evaluation.
 
-### Projects: an AI-security toolkit
+**Seeking an in-person Summer 2027 internship in Hyderabad, India (May–August).**
 
-Each project takes one way an AI system can be manipulated, builds a working detector or defense for it, and reports results on a held-out test set that was never used for tuning, including where it fails.
+[LinkedIn](https://www.linkedin.com/in/singireddy-shriyank-reddy-656b0328b/) · [Email](mailto:ssingir9@asu.edu)
 
-| Project | Attack surface | What it does |
-|---|---|---|
-| [**ToolGuard**](https://github.com/Shriyank-Reddy/ToolGuard) | Agent tools (MCP) | Static scanner for poisoned tool descriptions, hidden instructions, over-permissions and silent "rug-pull" changes. CLI, SARIF for GitHub code scanning, GitHub Action, pre-commit hook. |
-| [**PoisonWell**](https://github.com/Shriyank-Reddy/PoisonWell) | RAG knowledge bases | Attack + defense lab: plants malicious documents in an assistant's knowledge base and measures attack success with and without a layered defense. |
-| [**HiddenInk**](https://github.com/Shriyank-Reddy/HiddenInk) | Documents read by AI screeners | Finds hidden prompt injections in PDF/DOCX resumes (white text, tiny fonts, off-page text, hidden layers) and scores the risk. |
-| [**AgentBlackBox**](https://github.com/Shriyank-Reddy/AgentBlackBox) | Agent actions at runtime | Tamper-evident flight recorder and policy firewall for agents: hash-chained logs, taint tracking, canary tokens, a measured attack benchmark. |
-| [**Netrix**](https://github.com/Shriyank-Reddy/Netrix) | Personal data at rest | Offline scanner that maps Indian personal data (Aadhaar, PAN, UPI and more) across files and databases, with masked output and SARIF reports. |
+## Selected projects
 
-All five are Python, tested in GitHub Actions CI, use synthetic data only, and document their limitations in the README.
+| Project | What I built | Engineering focus |
+| :--- | :--- | :--- |
+| [**AgentBlackBox**](https://github.com/Shriyank-Reddy/AgentBlackBox) | A policy firewall and tamper-evident event recorder for simulated AI-agent tool calls. Includes an offline replay report and deterministic scenarios. | Python, policy enforcement, data-flow tracking, security testing |
+| [**ToolGuard**](https://github.com/Shriyank-Reddy/ToolGuard) | A static scanner for suspicious AI-agent tool definitions, with explainable findings, lockfile checks, SARIF output and CI integration. | Python, MCP security, developer tooling, CI |
+| [**Scoutly**](https://github.com/Shriyank-Reddy/Scoutly) | A browser-local internship discovery and tracking application with resume parsing, transparent matching and location filters. The documented demo uses labeled sample data until live refresh succeeds. | TypeScript, React, frontend engineering, data pipelines |
+| [**HiddenInk**](https://github.com/Shriyank-Reddy/HiddenInk) | A defensive PDF/DOCX inspection tool that surfaces hidden text and suspicious instructions intended for AI document screeners. | Python, document processing, classification, Streamlit |
+| [**PoisonWell**](https://github.com/Shriyank-Reddy/PoisonWell) | An experimental RAG security lab comparing a layered detection defense against synthetic attacks with separately reported development and held-out results. | Python, retrieval, evaluation, AI security |
 
-**Tools I use:** Python, scikit-learn, pytest, GitHub Actions, Streamlit, React/TypeScript.
+## How I approach engineering
+
+- **Build for a specific problem:** prioritize working software and clear interfaces over feature count.
+- **Test and measure:** document test cases, experimental setup, failures and limitations.
+- **Be transparent:** distinguish synthetic demonstrations from production use, and development results from held-out evaluations.
+- **Learn by building:** use AI-assisted development while studying the implementation, reviewing changes and developing my own programming fundamentals.
+
+## Technical toolkit
+
+| Area | Tools and technologies |
+| :--- | :--- |
+| Programming | Python, TypeScript, JavaScript, Java |
+| Web and data | React, Streamlit, SQLite |
+| Applied AI | scikit-learn, NumPy, retrieval-augmented generation, model evaluation |
+| Quality and collaboration | Git, GitHub Actions, pytest, Vitest, Playwright |
+| Security interests | Prompt-injection detection, AI-agent policy enforcement, privacy engineering |
+
+Explore the repositories for installation instructions, demos, architecture, evaluation methodology and limitations. I welcome technical feedback and opportunities to learn from engineering teams.
