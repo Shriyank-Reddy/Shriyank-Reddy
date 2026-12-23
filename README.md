@@ -5,7 +5,7 @@ Software engineering · AI security · Test automation
 
 I build practical software and defensive AI tooling, with a focus on reproducible tests, clear architecture and honest evaluation.
 
-**Summer 2027:** Available May 10–August 15 in Hyderabad, India; open to remote opportunities subject to location eligibility.  
+
 [LinkedIn](https://www.linkedin.com/in/singireddy-shriyank-reddy-656b0328b/) · [Email](mailto:ssingir9@asu.edu)
 
 ## Selected engineering projects
