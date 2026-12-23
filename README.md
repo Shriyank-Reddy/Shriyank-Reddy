@@ -12,6 +12,7 @@ I build practical software and defensive AI tooling, with a focus on reproducibl
 
 | Project | Engineering work | Evidence to review |
 | :--- | :--- | :--- |
+| **DeltaFrame** | Python runtime regression detector that compares function calls and exceptions between runs | [**Live demo**](https://deltaframe-demo.web.app/) · Same report, **2 → 81 database queries** |
 | [**AgentBlackBox**](https://github.com/Shriyank-Reddy/AgentBlackBox) | Python policy firewall, tamper-evident event recording, trace replay for simulated agents | [165 deterministic scenarios](https://github.com/Shriyank-Reddy/AgentBlackBox#benchmark-results) · 85% coverage gate · [demo](https://github.com/Shriyank-Reddy/AgentBlackBox#30-second-demo) |
 | [**Scoutly**](https://github.com/Shriyank-Reddy/Scoutly) | Browser-local resume parsing, explainable matching, job-board API ingestion and application tracking | [**Live app**](https://shriyank-reddy.github.io/Scoutly/) · [Screenshots](https://github.com/Shriyank-Reddy/Scoutly#screenshots) · [tests and Playwright smoke flow](https://github.com/Shriyank-Reddy/Scoutly/blob/main/STATUS.md) |
 | [**ToolGuard**](https://github.com/Shriyank-Reddy/ToolGuard) | MCP tool-definition scanning, permission checks, change detection and SARIF reporting | [CI integration](https://github.com/Shriyank-Reddy/ToolGuard#use-it-as-a-github-action) · [held-out evaluation](https://github.com/Shriyank-Reddy/ToolGuard#results) |
