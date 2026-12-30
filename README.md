@@ -1,35 +1,66 @@
-# Shriyank Reddy Singireddy
+<p align="center">
+  <img src="./profile/shriyank.webp" width="100%" alt="Shriyank — a pixel-art astronaut overlooking the Arizona desert at sunset">
+</p>
 
-**Computer Science undergraduate, Arizona State University (Class of 2029)**  
-Software engineering · AI security · Test automation
+<h3 align="center">Hey, I’m Shriyank Reddy Singireddy 👋</h3>
 
-I build practical software and defensive AI tooling, with a focus on reproducible tests, clear architecture and honest evaluation.
+<p align="center">
+  Computer Science at <strong>Arizona State University</strong> · Class of 2029<br>
+  I build Python debugging tools and test what AI agents are allowed to do.
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/singireddy-shriyank-reddy-656b0328b/"><img src="./profile/linkedin.svg" width="132" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:ssingir9@asu.edu"><img src="./profile/email.svg" width="132" alt="Email me at ssingir9@asu.edu"></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/singireddy-shriyank-reddy-656b0328b/) · [Email](mailto:ssingir9@asu.edu)
+<img align="right" width="30%" src="./profile/desk.webp" alt="">
 
-## Selected engineering projects
+### 🪐 A little about me
 
-| Project | Engineering work | Evidence to review |
-| :--- | :--- | :--- |
-| **DeltaFrame** | Python runtime regression detector that compares function calls and exceptions between runs | [**Live demo**](https://deltaframe-demo.web.app/) · Same report, **2 → 81 database queries** |
-| [**AgentBlackBox**](https://github.com/Shriyank-Reddy/AgentBlackBox) | Python policy firewall, tamper-evident event recording, trace replay for simulated agents | [165 deterministic scenarios](https://github.com/Shriyank-Reddy/AgentBlackBox#benchmark-results) · 85% coverage gate · [demo](https://github.com/Shriyank-Reddy/AgentBlackBox#30-second-demo) |
-| [**Scoutly**](https://github.com/Shriyank-Reddy/Scoutly) | Browser-local resume parsing, explainable matching, job-board API ingestion and application tracking | [**Live app**](https://shriyank-reddy.github.io/Scoutly/) · [Screenshots](https://github.com/Shriyank-Reddy/Scoutly#screenshots) · [tests and Playwright smoke flow](https://github.com/Shriyank-Reddy/Scoutly/blob/main/STATUS.md) |
-| [**ToolGuard**](https://github.com/Shriyank-Reddy/ToolGuard) | MCP tool-definition scanning, permission checks, change detection and SARIF reporting | [CI integration](https://github.com/Shriyank-Reddy/ToolGuard#use-it-as-a-github-action) · [held-out evaluation](https://github.com/Shriyank-Reddy/ToolGuard#results) |
-| [**PoisonWell**](https://github.com/Shriyank-Reddy/PoisonWell) | Layered RAG security experiments using a mock language model and synthetic data | [Evaluation methodology](https://github.com/Shriyank-Reddy/PoisonWell#results-real-numbers-from-python--m-poisonwellevaluate) · 100% to 50% attack success on 10 fresh held-out questions |
-| [**HiddenInk**](https://github.com/Shriyank-Reddy/HiddenInk) | Defensive PDF/DOCX scanner for hidden instructions and explainable risk findings | [Batch CLI](https://github.com/Shriyank-Reddy/HiddenInk#command-line) · [limitations](https://github.com/Shriyank-Reddy/HiddenInk#limitations) |
+🤖 I’m building a **personal AI assistant** that runs on my laptop. It can read files and search the web.
 
-> The AI-security experiments use simulated agents or synthetic data. Test counts and results are documented in the linked repositories, not claims of production adoption or real-world detection accuracy.
+🔎 I built [**Scoutly**](https://shriyank-reddy.github.io/Scoutly/) to help with my own internship search. I’m looking for a **Summer 2027 internship** in Hyderabad or a remote role I can do from India.
 
-## Technical skills
+🏎️ Away from my laptop, I’m into Formula 1, anime and the gym.
 
-- **Languages:** Python, TypeScript, JavaScript, Java
-- **Application development:** React, HTTP APIs, SQLite, Streamlit
-- **Quality engineering:** pytest, Vitest, Playwright, Git, GitHub Actions, SARIF
-- **Applied AI and security:** scikit-learn, RAG evaluation, agent permissions, policy enforcement
+<br clear="right">
 
-## How I work
+<h3 align="center">🛠️ My toolkit</h3>
 
-I use AI-assisted development as a learning tool, review implementations, and study the fundamentals behind each project. I document how to reproduce results, distinguish development from held-out evaluations, and report the limitations rather than hiding failures.
+<p align="center">
+  <img src="./profile/stack.svg" width="310" alt="Python, TypeScript, JavaScript, Java, React and SQLite">
+  <img src="./profile/tools.svg" width="310" alt="Git, GitHub Actions, pytest, Vitest, Playwright and scikit-learn">
+</p>
 
-I'm looking for a summer internship where I can contribute to software development, engineering quality or applied AI security while learning from experienced engineers.
+<h3 align="center">🕹️ Pick a project</h3>
+
+<p align="center">
+  <a href="https://deltaframe-demo.web.app/"><img src="./profile/deltaframe.svg" width="266" alt="DeltaFrame live demo — see why the same Python report went from 2 to 81 database queries"></a>
+  <a href="https://shriyank-reddy.github.io/Scoutly/"><img src="./profile/scoutly.svg" width="266" alt="Open Scoutly — match your résumé to internships in your browser"></a>
+  <a href="https://github.com/Shriyank-Reddy/AgentBlackBox"><img src="./profile/agentblackbox.svg" width="266" alt="AgentBlackBox — replay a simulated agent’s tool calls and see what got blocked"></a>
+  <a href="https://github.com/Shriyank-Reddy/ToolGuard"><img src="./profile/toolguard.svg" width="266" alt="ToolGuard — scan MCP tools for hidden instructions and excessive permissions"></a>
+  <a href="https://github.com/Shriyank-Reddy/HiddenInk"><img src="./profile/hiddenink.svg" width="266" alt="HiddenInk — find hidden instructions in PDF and DOCX résumés"></a>
+  <a href="https://github.com/Shriyank-Reddy/PoisonWell"><img src="./profile/poisonwell.svg" width="266" alt="PoisonWell — test how planted documents affect a retrieval-augmented assistant"></a>
+</p>
+
+<details>
+<summary><strong>🔬 Behind the projects</strong> · Source code, tests and results</summary>
+
+#### Developer tools and apps
+
+- [**DeltaFrame**](https://github.com/Shriyank-Reddy/DeltaFrame) compares Python runs. In the [Orders example](https://github.com/Shriyank-Reddy/DeltaFrame/tree/main/examples/orders), both versions print the same report. Looking up customers one order at a time adds **79 database queries**.
+- [**Scoutly**](https://github.com/Shriyank-Reddy/Scoutly) ranks internships by skills, interests and location. See [how scoring works](https://github.com/Shriyank-Reddy/Scoutly#how-matching-works-plain-words) and [what the browser tests cover](https://github.com/Shriyank-Reddy/Scoutly/blob/main/STATUS.md).
+
+#### AI security experiments
+
+I use simulated agents and synthetic data. These numbers describe small experiments. The linked reports include the misses and false positives.
+
+- [**AgentBlackBox**](https://github.com/Shriyank-Reddy/AgentBlackBox#benchmark-results) checked tool calls against a policy. It caught **90 of 93** attacks during development and **4 of 10** on new scenarios with the rules frozen.
+- [**ToolGuard**](https://github.com/Shriyank-Reddy/ToolGuard#results) caught **4 of 6** malicious tool definitions on a fresh test set and wrongly flagged **2 of 12** benign ones.
+- [**HiddenInk**](https://github.com/Shriyank-Reddy/HiddenInk#limitations) explains why it flagged text in a résumé and documents which hiding techniques it can miss.
+- [**PoisonWell**](https://github.com/Shriyank-Reddy/PoisonWell#results-real-numbers-from-python--m-poisonwellevaluate) tested a mock language model on 10 new questions. With the defenses enabled, successful attacks dropped from **10 to 5**.
+
+I use AI coding tools, review the implementations and document how to reproduce the results.
+
+</details>
