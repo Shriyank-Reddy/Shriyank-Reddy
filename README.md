@@ -18,11 +18,13 @@
 
 ### 🪐 A little about me
 
-🤖 I’m building a **personal AI assistant** that runs on my laptop. It can read files and search the web.
+🧠 Currently experimenting with local inference, agentic workflows, and just how much intelligence I can squeeze out of 8 GB of VRAM.
 
-🔎 I built [**Scoutly**](https://shriyank-reddy.github.io/Scoutly/) to help with my own internship search. I’m looking for a **Summer 2027 internship** in Hyderabad or a remote role I can do from India.
+🛰️ Exploring the intersection of machine intelligence, autonomous systems, and controlled paranoia.
 
-🏎️ Away from my laptop, I’m into Formula 1, anime and the gym.
+**One GPU, too many ideas, and an unreasonable amount of optimism.**
+
+⚙️ An advocate of recreational overengineering and automating mildly inconvenient things.
 
 <br clear="right">
 
